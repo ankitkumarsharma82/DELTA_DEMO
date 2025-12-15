@@ -1,2 +1,3 @@
-# DELTA_DEMO
-hello this is note for your daily use product :
+# githubchecking2
+This is for basic knowledge about git and github 
+hello what is this .
